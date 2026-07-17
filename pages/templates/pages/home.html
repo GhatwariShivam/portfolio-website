@@ -1,0 +1,115 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shivam Ghatwari</title>
+    <link rel="stylesheet" href="{% static 'css/home.css' %}">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="home">
+
+            <img src="{% static 'img/My_portrait.jpg' %}" alt="Profile Picture">
+
+            <h1>Shivam Ghatwari</h1>
+
+            <p>
+                Python Backend Developer | Computer Science Student |
+                Building web applications with Django and Python.
+            </p>
+
+        </section>
+
+        <section id="projects">
+
+            <h2>Projects</h2>
+
+            <div class="projects-container">
+                <article class="project-card">
+    
+                    <h3>Contact Book</h3>
+    
+                    <p>
+                        A simple terminal-based Contact Book application built with Python. It allows users to add, search, delete, and view contacts while demonstrating the use of dictionaries, functions, loops, and conditional statements.
+                    </p>
+    
+                    <a target="_blank" href="https://github.com/GhatwariShivam/contact-book-python">GitHub Repository</a>
+    
+                </article>    
+            </div>
+
+            <div class="projects-container">
+                <article class="project-card">
+    
+                    <h3>Expense Tracker</h3>
+    
+                    <p>
+                        A terminal-based Expense Tracker built with Python that helps users record and manage daily expenses. The project demonstrates object-oriented programming, JSON file storage, exception handling, and a well-structured, modular codebase.
+                    </p>
+    
+                    <a target="_blank" href="https://github.com/GhatwariShivam/expense-tracker">GitHub Repository</a>
+    
+                </article>    
+            </div>
+
+            <div class="projects-container">
+                <article class="project-card">
+    
+                    <h3>Student Management System</h3>
+    
+                    <p>
+                        A command-line Student Management System built with Python and SQLite3 for managing student records. The project demonstrates database design, SQL CRUD operations, parameterized queries, and persistent data storage using SQLite.
+                    </p>
+    
+                    <a target="_blank" href="https://github.com/GhatwariShivam/student-management">GitHub Repository</a>
+    
+                </article>    
+            </div>
+
+        </section>
+
+        <section id="contact">
+
+            <h2>Contact</h2>
+
+            <ul>
+                <li>
+                    <a href="mailto:shivamghatwari.work@gmail.com" target="_blank">Email</a>
+                </li>
+
+                <li>
+                    <a href="https://www.linkedin.com/in/shivam-ghatwari-841510418/" target="_blank">LinkedIn</a>
+                </li>
+
+                <li>
+                    <a href="https://github.com/GhatwariShivam" target="_blank">GitHub</a>
+                </li>
+            </ul>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>Made by Shivam Ghatwari &copy; 2026</p>
+
+    </footer>
+
+</body>
+</html>
