@@ -121,4 +121,4 @@ http://127.0.0.1:8000/
 **Shivam Ghatwari**
 
 - GitHub: https://github.com/GhatwariShivam
-- LinkedIn: *(Add your LinkedIn profile)*
+- LinkedIn: https://linkedin.com/in/shivam-ghatwari
